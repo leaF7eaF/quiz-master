@@ -145,4 +145,113 @@ const List<Map<String, dynamic>> chineseRecite9B = [
     "analysis": "秋瑾词，表达对被迫作女子、不能施展抱负的不甘。",
     "difficulty": 3
   },
+
+  // ===== 课外古诗词诵读 =====
+
+  // ---- 定风波（苏轼） ----
+  {
+    "id": "r9b_101", "subject": "chinese", "grade": "九年级下册",
+    "unit": "课外古诗词诵读", "lesson": "定风波",
+    "knowledge": "名句默写", "workbook": "自编", "type": "flash",
+    "stem": "莫听穿林打叶声，＿＿＿＿＿＿＿＿＿。",
+    "options": [], "answer": "何妨吟啸且徐行",
+    "analysis": "苏轼《定风波》，写雨中行路的洒脱。",
+    "difficulty": 1
+  },
+  {
+    "id": "r9b_102", "subject": "chinese", "grade": "九年级下册",
+    "unit": "课外古诗词诵读", "lesson": "定风波",
+    "knowledge": "名句默写", "workbook": "自编", "type": "flash",
+    "stem": "竹杖芒鞋轻胜马，＿＿＿＿＿＿＿。",
+    "options": [], "answer": "谁怕？一蓑烟雨任平生",
+    "analysis": "苏轼《定风波》名句，表达豁达胸襟。",
+    "difficulty": 1
+  },
+  {
+    "id": "r9b_103", "subject": "chinese", "grade": "九年级下册",
+    "unit": "课外古诗词诵读", "lesson": "定风波",
+    "knowledge": "名句默写", "workbook": "自编", "type": "flash",
+    "stem": "回首向来萧瑟处，归去，＿＿＿＿＿＿＿＿＿。",
+    "options": [], "answer": "也无风雨也无晴",
+    "analysis": "苏轼《定风波》结句，体现超然物外的人生态度。",
+    "difficulty": 2
+  },
+
+  // ---- 临江仙·夜登小阁（陈与义） ----
+  {
+    "id": "r9b_104", "subject": "chinese", "grade": "九年级下册",
+    "unit": "课外古诗词诵读", "lesson": "临江仙·夜登小阁",
+    "knowledge": "名句默写", "workbook": "自编", "type": "flash",
+    "stem": "忆昔午桥桥上饮，坐中多是豪英，＿＿＿＿＿＿＿＿＿。",
+    "options": [], "answer": "长沟流月去无声",
+    "analysis": "陈与义《临江仙》，回忆当年豪侠之游。",
+    "difficulty": 2
+  },
+  {
+    "id": "r9b_105", "subject": "chinese", "grade": "九年级下册",
+    "unit": "课外古诗词诵读", "lesson": "临江仙·夜登小阁",
+    "knowledge": "名句默写", "workbook": "自编", "type": "flash",
+    "stem": "杏花疏影里，＿＿＿＿＿＿＿。",
+    "options": [], "answer": "吹笛到天明",
+    "analysis": "陈与义《临江仙》名句，写春夜雅趣。",
+    "difficulty": 2
+  },
+  {
+    "id": "r9b_106", "subject": "chinese", "grade": "九年级下册",
+    "unit": "课外古诗词诵读", "lesson": "临江仙·夜登小阁",
+    "knowledge": "名句默写", "workbook": "自编", "type": "flash",
+    "stem": "闲登小阁看新晴。＿＿＿＿＿＿＿＿＿，＿＿＿＿＿＿＿＿＿。",
+    "options": [], "answer": "古今多少事，渔唱起三更",
+    "analysis": "陈与义《临江仙》结句，感慨历史沧桑。",
+    "difficulty": 3
+  },
+
+  // ---- 太常引·建康中秋夜（辛弃疾） ----
+  {
+    "id": "r9b_107", "subject": "chinese", "grade": "九年级下册",
+    "unit": "课外古诗词诵读", "lesson": "太常引·建康中秋夜",
+    "knowledge": "名句默写", "workbook": "自编", "type": "flash",
+    "stem": "一轮秋影转金波，＿＿＿＿＿＿＿。",
+    "options": [], "answer": "飞镜又重磨",
+    "analysis": "辛弃疾《太常引》，写中秋月色。",
+    "difficulty": 2
+  },
+  {
+    "id": "r9b_108", "subject": "chinese", "grade": "九年级下册",
+    "unit": "课外古诗词诵读", "lesson": "太常引·建康中秋夜",
+    "knowledge": "名句默写", "workbook": "自编", "type": "flash",
+    "stem": "把酒问姮娥：＿＿＿＿＿＿＿＿＿？",
+    "options": [], "answer": "被白发、欺人奈何",
+    "analysis": "辛弃疾《太常引》，以问月抒发壮志难酬的悲愤。",
+    "difficulty": 2
+  },
+  {
+    "id": "r9b_109", "subject": "chinese", "grade": "九年级下册",
+    "unit": "课外古诗词诵读", "lesson": "太常引·建康中秋夜",
+    "knowledge": "名句默写", "workbook": "自编", "type": "flash",
+    "stem": "乘风好去，＿＿＿＿＿＿＿，直下看山河。",
+    "options": [], "answer": "长空万里",
+    "analysis": "辛弃疾《太常引》，写欲飞身万里俯瞰祖国山河，壮志凌云。",
+    "difficulty": 2
+  },
+
+  // ---- 浣溪沙（纳兰性德） ----
+  {
+    "id": "r9b_110", "subject": "chinese", "grade": "九年级下册",
+    "unit": "课外古诗词诵读", "lesson": "浣溪沙",
+    "knowledge": "名句默写", "workbook": "自编", "type": "flash",
+    "stem": "身向云山那畔行，＿＿＿＿＿＿＿＿＿。",
+    "options": [], "answer": "北风吹断马嘶声",
+    "analysis": "纳兰性德《浣溪沙》，写塞外秋行。",
+    "difficulty": 2
+  },
+  {
+    "id": "r9b_111", "subject": "chinese", "grade": "九年级下册",
+    "unit": "课外古诗词诵读", "lesson": "浣溪沙",
+    "knowledge": "名句默写", "workbook": "自编", "type": "flash",
+    "stem": "＿＿＿＿＿＿＿＿＿，＿＿＿＿＿＿＿＿＿，夜凉如梦。",
+    "options": [], "answer": "一抹青山一分月，几行衰草两行虫",
+    "analysis": "纳兰性德《浣溪沙》下阕，写秋夜荒凉。",
+    "difficulty": 3
+  },
 ];
